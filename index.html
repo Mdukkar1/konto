@@ -106,6 +106,7 @@ small.n{color:var(--mut);display:block;margin-top:8px;font-size:14px}
 <h2>ভয়েস চেক</h2><p class="lead">উপরের উচ্চারণ-বাক্যটি পড়ে রেকর্ড করুন। থামলে ভলিউম, স্থিরতা, সুর, গতি, বিরতি ও উচ্চারণ মিলের ফলাফল পাবেন।</p>
 <div class="card ctr"><div class="meter"><div id="lv"></div></div>
 <div class="row"><button class="btn" id="rb">🎙️ রেকর্ড শুরু</button></div>
+<label class="n" style="display:block;margin-top:10px;font-size:14px;color:var(--mut)"><input type="checkbox" id="sr"> উচ্চারণ মিল ও গতিও চেক করব (শুধু Chrome/Edge; মাইক দ্বিতীয়বার অনুমতি চাইতে পারে)</label>
 <audio id="au" controls hidden></audio>
 <small class="n" id="rm">আপনার রেকর্ডিং কোথাও পাঠানো হয় না — শুধু আপনার ডিভাইসেই থাকে।</small>
 <div class="row" style="margin-top:12px"><label class="btn o" style="cursor:pointer">📁 মাইক ছাড়া: অডিও ফাইল দিয়ে চেক<input type="file" id="af" accept="audio/*" hidden></label></div></div>
@@ -176,13 +177,13 @@ $('rb').onclick=async function(){
  try{
   stream=await navigator.mediaDevices.getUserMedia({audio:true});
   rec=new MediaRecorder(stream);chunks=[];V={a:[],f:[],p:0,tx:'',t0:0,t1:0,on:0,lv:0};fr=0;$('vr').style.display='none';
-  var R=window.SpeechRecognition||window.webkitSpeechRecognition;SR=null;if(R){try{SR=new R();SR.lang='bn-BD';SR.continuous=true;SR.interimResults=false;SR.onresult=function(e){for(var i=e.resultIndex;i<e.results.length;i++)if(e.results[i].isFinal)V.tx+=' '+e.results[i][0].transcript};SR.onerror=function(){};SR.start()}catch(e){SR=null}}
+  var R=window.SpeechRecognition||window.webkitSpeechRecognition;SR=null;if(R&&$('sr').checked){try{SR=new R();SR.lang='bn-BD';SR.continuous=true;SR.interimResults=false;SR.onresult=function(e){for(var i=e.resultIndex;i<e.results.length;i++)if(e.results[i].isFinal)V.tx+=' '+e.results[i][0].transcript};SR.onerror=function(){};SR.start()}catch(e){SR=null}}
   rec.ondataavailable=function(e){chunks.push(e.data)};
   rec.onstop=function(){cancelAnimationFrame(raf);$('lv').style.width='0';try{SR&&SR.stop()}catch(e){}setTimeout(fin,800);stream.getTracks().forEach(function(t){t.stop()});try{ctx.close()}catch(e){}
    var a=$('au');a.src=URL.createObjectURL(new Blob(chunks,{type:rec.mimeType}));a.hidden=false;$('rb').textContent='🎙️ আবার রেকর্ড করুন';$('rm').textContent='এবার শুনুন: কথা কি ধীর ও স্পষ্ট? শব্দের শেষ ধ্বনি বোঝা যাচ্ছে? কণ্ঠ কি স্থির?'};
-  ctx=new (window.AudioContext||window.webkitAudioContext)();var an=ctx.createAnalyser();an.fftSize=2048;ctx.createMediaStreamSource(stream).connect(an);var buf=new Uint8Array(an.fftSize);
+  ctx=new (window.AudioContext||window.webkitAudioContext)();var an=ctx.createAnalyser();an.fftSize=2048;if(ctx.resume)ctx.resume();ctx.createMediaStreamSource(stream).connect(an);var buf=new Uint8Array(an.fftSize);
   (function loop(){an.getByteTimeDomainData(buf);var m=0;for(var i=0;i<buf.length;i++){m=Math.max(m,Math.abs(buf[i]-128))}$('lv').style.width=Math.min(100,m/90*100)+'%';sv(m,buf,ctx.sampleRate);raf=requestAnimationFrame(loop)})();
-  rec.start();$('rb').textContent='⏹ থামুন';$('rm').textContent='রেকর্ড হচ্ছে… উপরের বাক্যটি পড়ুন।';
+  rec.start(250);$('rb').textContent='⏹ থামুন';$('rm').textContent='রেকর্ড হচ্ছে… উপরের বাক্যটি পড়ুন।';
  }catch(e){var n=e&&e.name,f=window.self!==window.top;$('rm').textContent=!window.isSecureContext?'পেজটি https:// লিংকে খুলুন। file:// বা সাধারণ http-তে মাইক চলে না।':n==='NotFoundError'?'কোনো মাইক্রোফোন পাওয়া যায়নি। পিসিতে মাইক বা হেডসেট লাগান, তারপর পেজ রিলোড করুন।':n==='NotReadableError'?'মাইকটি অন্য অ্যাপ (Zoom, Discord, Teams ইত্যাদি) ব্যবহার করছে। সেটি বন্ধ করে আবার চেষ্টা করুন।':(n==='NotAllowedError'||n==='SecurityError')?(f?'এই পেজ অন্য পেজের ভেতরে (iframe) খোলা, তাই মাইক ব্লক। পেজের নিজস্ব লিংক আলাদা ট্যাবে খুলুন।':'অনুমতি ব্লক করা আছে। ঠিকানার বারের পাশের 🔒 আইকনে ক্লিক করে মাইক্রোফোন Allow করুন, তারপর পেজ রিলোড করুন।'):'মাইক্রোফোন চালু করা যায়নি ('+n+')।';$('rm').textContent+=' মাইক ছাড়া চাইলে নিচের "অডিও ফাইল" বোতাম ব্যবহার করুন।'}};
 })();
 </script>
