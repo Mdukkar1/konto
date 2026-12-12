@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>কণ্ঠস্বর — সুন্দর কণ্ঠে কথা বলা শিখুন</title>
+<meta name="description" content="বাংলায় সুন্দর ও মার্জিত কণ্ঠে কথা বলা শেখার ওয়েবসাইট — শ্বাসের অনুশীলন, উচ্চারণ, ভয়েস চেক ও দৈনিক রুটিন।">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#faf6f0;--card:#fff;--ink:#2a2230;--mut:#6d6577;--acc:#7a3e9d;--acc2:#e08a4b;--line:#e8dfd3;--soft:#f1e8f6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17131c;--card:#221c2a;--ink:#f1ebf6;--mut:#a89fb5;--acc:#c08ae6;--acc2:#f0a463;--line:#352d40;--soft:#2c2336;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17131c;--card:#221c2a;--ink:#f1ebf6;--mut:#a89fb5;--acc:#c08ae6;--acc2:#f0a463;--line:#352d40;--soft:#2c2336;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Hind Siliguri','Noto Sans Bengali',system-ui,sans-serif;line-height:1.7;font-size:17px}
+.w{max-width:760px;margin:0 auto;padding:0 18px}
+header.h{padding:44px 0 28px;text-align:center}
+.logo{font-size:15px;color:var(--acc);font-weight:600;letter-spacing:.5px}
+h1{font-size:clamp(30px,7vw,46px);line-height:1.25;margin:10px 0 12px}
+h1 span{color:var(--acc)}
+.sub{color:var(--mut);max-width:560px;margin:0 auto 22px}
+.btn{display:inline-block;background:var(--acc);color:#fff;border:0;border-radius:999px;padding:11px 24px;font:600 16px inherit;font-family:inherit;cursor:pointer;text-decoration:none}
+.btn.o{background:transparent;color:var(--acc);border:1.5px solid var(--acc)}
+.btn:disabled{opacity:.5}
+.wave{display:flex;gap:4px;justify-content:center;align-items:center;height:46px;margin:22px 0 0}
+.wave i{width:5px;border-radius:3px;background:linear-gradient(var(--acc),var(--acc2));animation:wv 1.4s ease-in-out infinite}
+@keyframes wv{0%,100%{height:8px}50%{height:42px}}
+section{padding:26px 0}
+h2{font-size:26px;margin:0 0 6px}
+.lead{color:var(--mut);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:12px}
+details.card{padding:0}
+summary{cursor:pointer;padding:15px 18px;font-weight:600;list-style:none;display:flex;gap:12px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary b{background:var(--soft);color:var(--acc);width:32px;height:32px;border-radius:50%;display:grid;place-items:center;flex:none}
+details[open] summary{color:var(--acc)}
+details .b{padding:0 18px 16px 62px;color:var(--ink)}
+details .b li{margin:4px 0}
+.tip{background:var(--soft);border-radius:12px;padding:9px 13px;margin-top:10px;font-size:15px}
+.circ{width:150px;height:150px;border-radius:50%;margin:10px auto;background:radial-gradient(var(--acc),var(--acc2));display:grid;place-items:center;color:#fff;font-weight:700;text-align:center;transition:transform 4s ease-in-out;opacity:.92}
+.ctr{text-align:center}
+.tw{font-size:20px;padding:12px 14px;border-left:4px solid var(--acc2);background:var(--card);border-radius:10px;margin:8px 0}
+.meter{height:12px;background:var(--soft);border-radius:8px;overflow:hidden;margin:12px 0}
+.meter div{height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .08s}
+.chk{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line);cursor:pointer}
+.chk:last-child{border:0}
+.chk input{width:22px;height:22px;accent-color:var(--acc)}
+.bar{height:10px;background:var(--soft);border-radius:8px;overflow:hidden;margin:8px 0 4px}
+.bar div{height:100%;background:var(--acc);width:0;transition:width .3s}
+textarea{width:100%;min-height:96px;border:1.5px solid var(--line);border-radius:14px;padding:12px;font:inherit;background:var(--bg);color:var(--ink);resize:vertical}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-size:15px;cursor:pointer}
+.ans{white-space:pre-wrap;margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+audio{width:100%;margin-top:12px}
+nav.t{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}
+nav.t .w{display:flex;gap:6px;overflow-x:auto;padding:8px 18px;scrollbar-width:none}
+nav.t a{white-space:nowrap;color:var(--mut);text-decoration:none;padding:6px 13px;border-radius:999px;font-size:15px}
+nav.t a:hover{background:var(--soft);color:var(--acc)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.card .r{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}.card .r:last-of-type{border:0}.r b{color:var(--acc);white-space:nowrap;text-align:right}.r span{color:var(--mut);font-size:15px;display:block}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:30px 0 40px}
+small.n{color:var(--mut);display:block;margin-top:8px;font-size:14px}
+</style>
+</head>
+<body>
+<header class="h"><div class="w">
+<div class="logo">🎙️ কণ্ঠস্বর</div>
+<h1>অল্প সময়ে শিখুন <span>সুন্দর ও মার্জিত</span> কণ্ঠে কথা বলা</h1>
+<p class="sub">প্রতিদিন মাত্র ১৫ মিনিট। সহজ পাঠ, হাতেকলমে অনুশীলন আর স্বয়ংক্রিয় ভয়েস চেক — সব এক জায়গায়।</p>
+<a class="btn" href="#plan">আজই শুরু করুন</a>
+<div class="wave" aria-hidden="true"></div>
+</div></header>
+
+<nav class="t"><div class="w"><a href="#lessons">পাঠ</a><a href="#plan">দৈনিক রুটিন</a><a href="#breath">শ্বাস</a><a href="#twist">উচ্চারণ</a><a href="#rec">রেকর্ড</a></div></nav>
+
+<main class="w">
+<section id="lessons">
+<h2>৬টি মূল পাঠ</h2><p class="lead">প্রতিটি পাঠ খুলে পড়ুন, তারপর অনুশীলনে যান।</p>
+<details class="card" open><summary><b>১</b> পেটের শ্বাস (ডায়াফ্রাম)</summary><div class="b"><ul><li>কণ্ঠের আসল শক্তি আসে বুক নয়, পেট থেকে।</li><li>নাক দিয়ে ধীরে শ্বাস নিন; পেট ফুলবে, কাঁধ নড়বে না।</li><li>মুখ দিয়ে ধীরে ছাড়তে ছাড়তে কথা বলুন।</li></ul><div class="tip">💡 হাত পেটে রেখে অনুভব করুন — শ্বাসে পেট ওঠে, ছাড়লে নামে।</div></div></details>
+<details class="card"><summary><b>২</b> বসা-দাঁড়ানোর ভঙ্গি</summary><div class="b"><ul><li>মেরুদণ্ড সোজা, কাঁধ শিথিল, থুতনি সমান্তরাল।</li><li>ঝুঁকে বা গুটিয়ে বসলে গলা চেপে যায়, কণ্ঠ সরু ও ভারী শোনায়।</li><li>কথা বলার আগে একবার কাঁধ ঘুরিয়ে নিন।</li></ul></div></details>
+<details class="card"><summary><b>৩</b> গলা ও ঠোঁটের ওয়ার্ম-আপ</summary><div class="b"><ul><li>ঠোঁট বন্ধ করে "ম্‌ম্‌ম্‌ম্‌" গুনগুন করুন — ৩০ সেকেন্ড।</li><li>ঠোঁট কাঁপিয়ে "ব্‌র্‌র্‌র্‌" করুন, সুর নিচ থেকে উপরে নিন।</li><li>জিভ বের করে ডানে-বামে-উপরে-নিচে ঘোরান।</li><li>কুসুম গরম পানি পান করুন; খুব ঠান্ডা বা চিৎকার এড়ান।</li></ul></div></details>
+<details class="card"><summary><b>৪</b> স্পষ্ট উচ্চারণ</summary><div class="b"><ul><li>প্রতিটি শব্দের শেষ ধ্বনি গিলে ফেলবেন না।</li><li>মুখ একটু বেশি খুলে ধীরে পড়ুন — "অ/আ", "ড়/র", "শ/স" আলাদা করুন।</li><li>কলম দাঁতে চেপে একটি অনুচ্ছেদ পড়ুন, তারপর কলম ছাড়া — পার্থক্য টের পাবেন।</li></ul></div></details>
+<details class="card"><summary><b>৫</b> গতি ও বিরতি</summary><div class="b"><ul><li>তাড়াহুড়ো মানেই অস্পষ্টতা। স্বাভাবিকের চেয়ে ১০–২০% ধীরে বলুন।</li><li>কমা-দাঁড়িতে থামুন; গুরুত্বপূর্ণ কথার আগে ১ সেকেন্ড নীরবতা দিন।</li><li>"আ…", "মানে…" এর বদলে নীরবতা বেছে নিন।</li></ul></div></details>
+<details class="card"><summary><b>৬</b> সুর, আবেগ ও নম্রতা</summary><div class="b"><ul><li>একঘেয়ে সুরে নয়, অর্থ অনুযায়ী সুর ওঠানামা করান।</li><li>বাক্যের শেষে সুর নামান, প্রশ্নে সামান্য তুলুন।</li><li>মুখে হাসি রেখে বললে কণ্ঠ আপনিই উষ্ণ ও মার্জিত শোনায়।</li></ul></div></details>
+</section>
+
+<section id="plan">
+<h2>আজকের ১৫ মিনিটের রুটিন</h2><p class="lead">একটি একটি করে টিক দিন।</p>
+<div class="card" id="cl"></div>
+<div class="bar"><div id="pb"></div></div><small class="n" id="pt"></small>
+</section>
+
+<section id="breath">
+<h2>শ্বাসের অনুশীলন</h2><p class="lead">৪ সেকেন্ড নিন · ৪ ধরুন · ৬ ছাড়ুন। ৫ বার করুন।</p>
+<div class="card ctr"><div class="circ" id="bc">প্রস্তুত</div><button class="btn" id="bb">শুরু করুন</button></div>
+</section>
+
+<section id="twist">
+<h2>উচ্চারণ অনুশীলন</h2><p class="lead">প্রথমে ধীরে, তারপর ধীরে ধীরে গতি বাড়ান — কিন্তু স্পষ্টতা ঠিক রাখুন।</p>
+<div id="tws"></div>
+<div class="row"><button class="btn o" id="nt">পরের বাক্য ➜</button></div>
+</section>
+
+<section id="rec">
+<h2>ভয়েস চেক</h2><p class="lead">উপরের উচ্চারণ-বাক্যটি পড়ে রেকর্ড করুন। থামলে ভলিউম, স্থিরতা, সুর, গতি, বিরতি ও উচ্চারণ মিলের ফলাফল পাবেন।</p>
+<div class="card ctr"><div class="meter"><div id="lv"></div></div>
+<div class="row"><button class="btn" id="rb">🎙️ রেকর্ড শুরু</button></div>
+<audio id="au" controls hidden></audio>
+<small class="n" id="rm">আপনার রেকর্ডিং কোথাও পাঠানো হয় না — শুধু আপনার ডিভাইসেই থাকে।</small></div>
+<div class="card" id="vr" style="display:none"></div>
+</section>
+
+</main>
+<footer>🎙️ কণ্ঠস্বর · প্রতিদিন অনুশীলন, প্রতিদিন উন্নতি</footer>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+// waves
+var wv=document.querySelector('.wave');for(var i=0;i<24;i++){var e=document.createElement('i');e.style.animationDelay=(i*0.07)+'s';wv.appendChild(e)}
+// checklist
+var items=['ঠোঁট ও গলার ওয়ার্ম-আপ (২ মিনিট)','পেটের শ্বাস ৫ বার (২ মিনিট)','উচ্চারণ বাক্য ৩টি ধীরে পড়া (৩ মিনিট)','একটি অনুচ্ছেদ জোরে পড়ে রেকর্ড করা (৪ মিনিট)','রেকর্ড শুনে একটি উন্নতির জায়গা লেখা (৪ মিনিট)'];
+var key='kontho-'+new Date().toDateString(),st=[];
+try{st=JSON.parse(localStorage.getItem(key)||'[]')}catch(e){}
+function save(){try{localStorage.setItem(key,JSON.stringify(st))}catch(e){}}
+function paint(){var n=st.filter(Boolean).length;$('pb').style.width=(n/items.length*100)+'%';$('pt').textContent=n===items.length?'🎉 অভিনন্দন! আজকের রুটিন শেষ।':n+' / '+items.length+' সম্পন্ন'}
+items.forEach(function(t,i){var l=document.createElement('label');l.className='chk';var c=document.createElement('input');c.type='checkbox';c.checked=!!st[i];c.onchange=function(){st[i]=c.checked;save();paint()};var s=document.createElement('span');s.textContent=t;l.appendChild(c);l.appendChild(s);$('cl').appendChild(l)});paint();
+// breathing
+var bt=null,bc=$('bc');
+function stopB(){clearTimeout(bt);bt=null;bc.style.transform='scale(1)';bc.textContent='প্রস্তুত';$('bb').textContent='শুরু করুন'}
+$('bb').onclick=function(){
+ if(bt){stopB();return}
+ var cyc=0;$('bb').textContent='থামুন';
+ (function step(){
+  if(cyc>=5){stopB();bc.textContent='সাবাশ! ✔';return}
+  bc.style.transitionDuration='4s';bc.style.transform='scale(1.35)';bc.textContent='শ্বাস নিন…';
+  bt=setTimeout(function(){bc.textContent='ধরে রাখুন';
+   bt=setTimeout(function(){bc.style.transitionDuration='6s';bc.style.transform='scale(1)';bc.textContent='ধীরে ছাড়ুন…';
+    bt=setTimeout(function(){cyc++;step()},6000)},4000)},4000)})()};
+// twisters
+var tw=['কাঁচা আম, পাকা আম, মিষ্টি আম খাব।','পাখি ডাকে ভোরবেলা, ফুল ফোটে সারাবেলা।','বড় বড় বাঁশবনে বক বসে বসে বাঁশি বাজায়।','চটপট চাকা চলে চলে, চারদিক ছুটে চলে।','শান্ত সকালে সুন্দর সুরে সবাই সুখে গান গায়।','আমি আস্তে, স্পষ্ট ও মার্জিত ভাষায় কথা বলব।'],ti=0;
+function showT(){var d=document.createElement('div');d.className='tw';d.textContent=tw[ti];var h=$('tws');h.textContent='';h.appendChild(d)}
+$('nt').onclick=function(){ti=(ti+1)%tw.length;showT()};showT();
+// recorder
+var V,SR=null,fr=0;
+function avg(x){return x.reduce(function(s,v){return s+v},0)/x.length}
+function sd(x){var m=avg(x);return Math.sqrt(avg(x.map(function(v){return (v-m)*(v-m)})))}
+function acf(b,sr){var n=b.length,x=new Float32Array(n),i,l;for(i=0;i<n;i++)x[i]=(b[i]-128)/128;var lo=Math.floor(sr/400),hi=Math.min(Math.floor(sr/70),n-2),c=[],best=0;for(l=lo;l<=hi;l++){var s=0;for(i=0;i<n-l;i+=2)s+=x[i]*x[i+l];c[l]=s;if(s>best)best=s}var e=0;for(i=0;i<n;i+=2)e+=x[i]*x[i];if(best<0.3*e)return 0;for(l=lo+1;l<hi;l++){if(c[l]>0.9*best&&c[l]>=c[l-1]&&c[l]>=c[l+1])return sr/l}return 0}
+function sv(m,buf,sr){if(!V)return;var t=performance.now();if(m>12){if(!V.t0)V.t0=t;if(V.on&&t-V.lv>500)V.p++;V.lv=t;V.on=1;V.t1=t;V.a.push(m);if(++fr%4===0){var f=acf(buf,sr);if(f)V.f.push(f)}}}
+function fin(){
+ var c=$('vr'),sum=[];c.style.display='block';c.textContent='';
+ var h=document.createElement('h3');h.textContent='📊 আপনার ভয়েস চেক ফলাফল';h.style.margin='0 0 6px';c.appendChild(h);
+ function row(l,v,t){var d=document.createElement('div');d.className='r';var a=document.createElement('div');a.textContent=l;var s=document.createElement('span');s.textContent=t;a.appendChild(s);var b=document.createElement('b');b.textContent=v;d.appendChild(a);d.appendChild(b);c.appendChild(d);sum.push(l+': '+v+' ('+t+')')}
+ var a=V.a;
+ if(a.length<20){var p=document.createElement('p');p.textContent='কণ্ঠ খুব কম শোনা গেছে। মাইকের কাছে এসে একটু জোরে বলুন, তারপর আবার চেষ্টা করুন।';c.appendChild(p);return}
+ var m=avg(a),cv=sd(a)/m;
+ row('ভলিউম',m<25?'ক্ষীণ':m>75?'জোরালো':'ভালো',m<25?'পেটের শ্বাসে একটু জোরে বলুন':m>75?'একটু নরম করে বললে আরও মার্জিত শোনাবে':'সঠিক পরিসরে আছে');
+ row('স্থিরতা',cv>0.6?'ওঠানামা বেশি':'স্থির',cv>0.6?'বাক্যের শেষ পর্যন্ত শ্বাস ধরে রাখুন':'কণ্ঠ সমান শক্তিতে চলছে');
+ if(V.f.length>=5){var mf=avg(V.f),st=sd(V.f.map(function(x){return 12*Math.log2(x/mf)}));row('সুরের ওঠানামা',st<1.2?'একঘেয়ে':st>5?'অস্থির':'প্রাণবন্ত',(st<1.2?'অর্থ অনুযায়ী সুর ওঠানামা করান':st>5?'সুর কাঁপছে — ধীরে ও শ্বাস নিয়ন্ত্রণে বলুন':'সুরে স্বাভাবিক ওঠানামা আছে')+' · গড় ≈ '+Math.round(mf)+' Hz')}
+ var w=V.tx.trim().split(/\s+/).filter(Boolean),dur=(V.t1-V.t0)/60000;
+ if(w.length>=2&&dur>0.03){var wpm=Math.round(w.length/dur);row('গতি',wpm+' শব্দ/মিনিট',wpm>150?'একটু ধীরে বলুন':wpm<70?'আরেকটু স্বচ্ছন্দ গতিতে বলুন':'চমৎকার গতি')}
+ row('বিরতি',V.p+' বার',V.p===0?'কমা-দাঁড়িতে ছোট বিরতি নিন':'বিরতি নিচ্ছেন — ভালো');
+ var nz=function(s){return s.replace(/[^\u0980-\u09FF\s]/g,' ').split(/\s+/).filter(Boolean)},tg=nz(tw[ti]),sp=nz(V.tx);
+ if(sp.length){var ok=tg.filter(function(x){return sp.indexOf(x)>-1}).length;row('উচ্চারণ মিল',Math.round(ok/tg.length*100)+'%','ব্রাউজার যা শুনেছে তার সাথে বাক্যের মিল — মোটামুটি গাইড মাত্র')}else row('উচ্চারণ মিল','—','এই ব্রাউজারে বাংলা বক্তব্য চেনা যায়নি; মোবাইল Chrome-এ চেষ্টা করুন');
+ c.scrollIntoView({behavior:'smooth',block:'nearest'})}
+var rec=null,chunks=[],ctx=null,raf=0,stream=null;
+$('rb').onclick=async function(){
+ if(rec&&rec.state==='recording'){rec.stop();return}
+ try{
+  stream=await navigator.mediaDevices.getUserMedia({audio:true});
+  rec=new MediaRecorder(stream);chunks=[];V={a:[],f:[],p:0,tx:'',t0:0,t1:0,on:0,lv:0};fr=0;$('vr').style.display='none';
+  var R=window.SpeechRecognition||window.webkitSpeechRecognition;SR=null;if(R){try{SR=new R();SR.lang='bn-BD';SR.continuous=true;SR.interimResults=false;SR.onresult=function(e){for(var i=e.resultIndex;i<e.results.length;i++)if(e.results[i].isFinal)V.tx+=' '+e.results[i][0].transcript};SR.onerror=function(){};SR.start()}catch(e){SR=null}}
+  rec.ondataavailable=function(e){chunks.push(e.data)};
+  rec.onstop=function(){cancelAnimationFrame(raf);$('lv').style.width='0';try{SR&&SR.stop()}catch(e){}setTimeout(fin,800);stream.getTracks().forEach(function(t){t.stop()});try{ctx.close()}catch(e){}
+   var a=$('au');a.src=URL.createObjectURL(new Blob(chunks,{type:rec.mimeType}));a.hidden=false;$('rb').textContent='🎙️ আবার রেকর্ড করুন';$('rm').textContent='এবার শুনুন: কথা কি ধীর ও স্পষ্ট? শব্দের শেষ ধ্বনি বোঝা যাচ্ছে? কণ্ঠ কি স্থির?'};
+  ctx=new (window.AudioContext||window.webkitAudioContext)();var an=ctx.createAnalyser();an.fftSize=2048;ctx.createMediaStreamSource(stream).connect(an);var buf=new Uint8Array(an.fftSize);
+  (function loop(){an.getByteTimeDomainData(buf);var m=0;for(var i=0;i<buf.length;i++){m=Math.max(m,Math.abs(buf[i]-128))}$('lv').style.width=Math.min(100,m/90*100)+'%';sv(m,buf,ctx.sampleRate);raf=requestAnimationFrame(loop)})();
+  rec.start();$('rb').textContent='⏹ থামুন';$('rm').textContent='রেকর্ড হচ্ছে… উপরের বাক্যটি পড়ুন।';
+ }catch(e){$('rm').textContent='মাইক্রোফোন চালু করা যায়নি। ব্রাউজারে মাইক্রোফোনের অনুমতি দিন, অথবা পেজটি সরাসরি ব্রাউজারে খুলুন।'}};
+})();
+</script>
+</body>
+</html>
